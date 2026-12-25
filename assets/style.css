@@ -170,6 +170,16 @@ h2 { margin: 0 0 10px; color: var(--navy); font-family: var(--serif); font-size:
 .footer strong { color: var(--body); }
 .footer a { color: var(--body); }
 .footer .fine { max-width: 800px; }
+.footer-meta { margin-top: 10px; color: var(--muted); font-size: 11px; padding-bottom: 4px; }
+
+.footer { padding-bottom: 0; }
+.footer .legal-note { padding-top: 0; color: var(--muted); font-size: 12px; line-height: 1.6; }
+.footer .footer-dark { margin-top: 22px; padding: 30px 0 22px; background: var(--navy); color: #c7d7e6; }
+.footer .footer-cols { display: grid; grid-template-columns: 1fr 1.1fr 0.9fr 1.2fr; gap: 30px; }
+.footer .footer-col h3 { margin: 0 0 9px; font-family: var(--sans); font-size: 13px; font-weight: 800; color: #fff; letter-spacing: 0.01em; }
+.footer .footer-col ul { list-style: none; margin: 0; padding: 0; }
+.footer .footer-col li { margin: 5px 0; font-size: 12.5px; line-height: 1.5; color: #b8cbdc; }
+.footer .footer-bottom { margin-top: 22px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 11px; color: #92a9be; }
 /* hub */
 body.hub { background: #f3f7fb; }
 .hub-hero { padding: 48px 0 34px; border-bottom: 1px solid var(--line); }
@@ -261,6 +271,7 @@ body.hub { background: #f3f7fb; }
   .model-card .m-name { font-size: 24px; }
   .model-card .m-qr { width: 43px; height: 43px; flex-basis: 43px; }
   .hub-hero { padding-top: 34px; }
+  .footer .footer-cols { grid-template-columns: 1fr 1fr; gap: 22px 24px; }
   .other-box { padding: 17px; }
   .doc-status { white-space: normal; }
 }
@@ -337,6 +348,13 @@ body.hub { background: #f3f7fb; }
   .version-item .v { font-size: 11px; }
   .other-models { display: none; }
   .footer { margin-top: 28px; padding: 14px 0 0; font-size: 10px; }
+  .footer .legal-note { font-size: 9px; }
+  .footer-meta { margin-top: 6px; font-size: 8px; }
+  .footer .footer-dark { margin-top: 14px; padding: 14px 0 12px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .footer .footer-cols { gap: 16px; }
+  .footer .footer-col h3 { font-size: 9px; margin-bottom: 4px; }
+  .footer .footer-col li { font-size: 8px; margin: 2px 0; }
+  .footer .footer-bottom { font-size: 8px; margin-top: 10px; padding-top: 8px; }
   a { text-decoration: none; color: inherit; }
   .legend { font-size: 10px; margin-top: 10px; }
   .info { break-before: auto; }
